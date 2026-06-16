@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="hero">
+
+        <div class="content">
+
+            <h1>AI Resume Analyzer</h1>
+
+            <p>
+                Upload your resume and discover the best career opportunities
+                based on your skills and experience.
+            </p>
+
+            <!-- Upload Card -->
+
+            <div class="card">
+
+                <h2>Upload Resume</h2>
+
+                <input type="file" id="resumeFile" accept=".pdf">
+
+                <input type="text" id="jobRole" placeholder="Enter Target Job Role (Example: Frontend Developer)">
+
+                <button id="analyzeBtn">
+                    Analyze Resume
+                </button>
+
+            </div>
+
+            <!-- Loading Section -->
+
+            <div id="loading" style="display: none;">
+
+                <div class="loader"></div>
+
+                <p>Analyzing Resume...</p>
+
+            </div>
+
+            <!-- Results Section -->
+
+            <div id="resultSection" style="display: none;">
+
+                <!-- Match Percentage -->
+
+                <div class="result-card">
+
+                    <h2>Match Percentage</h2>
+
+                    <h1 id="matchPercentage">
+                        0%
+                    </h1>
+
+                </div>
+
+                <!-- Recommended Roles + Missing Skills -->
+
+                <div class="result-grid">
+
+                    <div class="result-card">
+
+                        <h2>Recommended Roles</h2>
+
+                        <ul id="recommendedRoles"></ul>
+
+                    </div>
+
+                    <div class="result-card">
+
+                        <h2>Missing Skills</h2>
+
+                        <ul id="missingSkills"></ul>
+
+                    </div>
+
+                </div>
+
+                <!-- Suggestions -->
+
+                <div class="result-card">
+
+                    <h2>Suggestions</h2>
+
+                    <ul id="suggestions"></ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PDF.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
